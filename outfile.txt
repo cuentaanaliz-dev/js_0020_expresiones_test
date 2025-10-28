@@ -1,0 +1,62 @@
+bun test v1.3.1 (89fa0f34)
+
+dateFunctions.test.js:
+(pass) get the current date
+(pass) get the year of a date
+(pass) get the month of a date
+(pass) get the day of the month
+(pass) change the year of a date
+(pass) add days to a date
+(pass) get the day of the week
+(pass) format a date as dd/mm/yyyy
+(pass) check if one date is before another
+(pass) check if one date is after another
+
+mathFunctions.test.js:
+(pass) rounds 2.5 to 3
+(pass) ceil 2.1 to 3
+(pass) floor 2.9 to 2
+(pass) finds max in list of numbers
+(pass) finds min in list of numbers
+(pass) calculates power of 2^3 to 8
+(pass) generates random number is less than 1
+(pass) converts PI radians to 180 degrees
+(pass) finds square root of 16 to 4
+(pass) calculates natural logarithm of e^1 to 1
+
+stringFunction.test.js:
+(pass) get length of "hello"
+(pass) convert "hello" to upper case
+(pass) convert "HELLO" to lower case
+(pass) "hello world" includes "world"
+(pass) "hello" starts with "he"
+(pass) "hello" ends with "lo"
+(pass) repeat "hi" 3 times
+(pass) replace "world" with "there" in "hello world"
+(pass) trim whitespace from " hello "
+(pass) concatenate "hello" and " world"
+
+app.test.js:
+(pass) adds 1 + 2 to equal 3
+(pass) subtracts 5 - 2 to equal 3
+(pass) multiplies 2 * 3 to equal 6
+(pass) divides 8 / 4 to equal 2
+(pass) modulus 10 % 4 to equal 2
+(pass) exponent 2 ^ 3 to equal 8
+(pass) square root of 9 to equal 3
+
+logicFunctions.test.js:
+(pass) checks if 4 is even
+(pass) checks if 5 is greater than 3
+(pass) checks if 3 is less than or equal to 5
+(pass) checks if 10 is in range between 1 and 20
+(pass) checks if two numbers are equal
+(pass) checks if two numbers are not equal
+(pass) either 5 is truthy or 0 is truthy
+(pass) neither 0 nor null is truthy
+(pass) exclusive or between 5 and 0
+
+ 46 pass
+ 0 fail
+ 47 expect() calls
+Ran 46 tests across 5 files. [77.00ms]
